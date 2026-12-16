@@ -3,7 +3,7 @@ name = "fatfinger"
 version = "0.1.0"
 description = "Make a clean AI draft read like it was typed."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 
 [project.scripts]
 fatfinger = "fatfinger.cli:main"
@@ -26,7 +26,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]

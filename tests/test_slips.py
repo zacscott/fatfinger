@@ -25,7 +25,7 @@ class SlipTest(unittest.TestCase):
                 out = slip(word, p, rng=random.Random(seed))
                 with self.subTest(word=word, seed=seed, out=out):
                     self.assertEqual(len(out), len(word))
-                    for was, now in zip(word, out):
+                    for was, now in zip(word, out, strict=True):
                         self.assertFalse(was != now and was in VOWELS and now in VOWELS)
 
     def test_no_vowel_is_swapped_with_another_vowel(self) -> None:
